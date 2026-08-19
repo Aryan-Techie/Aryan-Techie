@@ -10,7 +10,8 @@ Indie Creator | Open Source Contributor | Writer
 • **Computer Science** student @ *IIT Patna '28* 🎓  
 • **Founder** of [AROICE](https://aroice.in) - building thoughtful digital tools for intentional living  
 • **Content creator** on [@aroice](https://youtube.com/@aroice) - videos on focus, philosophy & creativity  
-• **Linux enthusiast** - daily drives [Omarchy](https://omarchy.org/) (Arch Linux + Hyprland) | 🐵[MONKEYBAR](https://monkeybar.aroice.in) & ✅ [Todoist for Omarchy](https://github.com/Aryan-Techie/omarchy-todoist) Creator.  
+• **Linux enthusiast** - daily drives [Omarchy](https://omarchy.org/) (Arch Linux + Hyprland) | 🐵[MONKEYBAR](https://monkeybar.aroice.in), 
+• **Built** ✅ [Todoist for Omarchy](https://github.com/Aryan-Techie/omarchy-todoist) & 🖱️ [Waynergy](https://github.com/Aryan-Techie/omarchy-waynergy-plugin).
 • **Chrome extension developer** - created 🛡️[ARGON](https://argon.aroice.in) & 🔥[ASHES](https://ashes.aroice.in)  
 • Works with **JavaScript/TypeScript**, React, Chrome Extension APIs, Python  
 
