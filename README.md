@@ -10,6 +10,7 @@
 • **Computer Science** student @ *IIT Patna '28* 🎓  
 • **Software Development Engineer** at [Lane](https://inlane.in) & **Design Engineer** at [Once UI](https://once-ui.com)  
 • **Founder** of [AROICE](https://aroice.in) - building thoughtful digital tools for intentional living  
+• 🗓️ **Sentences from my essays, on real things** - tees, posters and a 2027 calendar with footnotes, in the [AROICE shop](https://aroice.in/shop)  
 • ✍️ Building [Graphite](https://graphite.aroice.in), a quiet Markdown writing app & 📱 [Dekko](https://github.com/Aryan-Techie/phonebox-dekko), which turns an old phone into a touch panel for your computer  
 • 🏆 **1st place, Cyber Suraksha CTF** & **2nd place, 24-hour hackathon** at the Rajasthan Police Cyber Security Hackathon 2026  
 • **Content creator** on [@aroice](https://youtube.com/@aroice) - videos on focus, philosophy & creativity  
@@ -36,6 +37,7 @@ my writings - [aryantechie.com/blog](https://aryantechie.com/blog)*
 
 ## support me
 [![GitHub Sponsor](https://img.shields.io/badge/GitHub_Sponsor-aryan--techie-EA4AAA?style=flat-square&logo=github-sponsors)](https://github.com/sponsors/aryan-techie)
+[![Shop](https://img.shields.io/badge/Shop-aroice.in/shop-000000?style=flat-square)](https://aroice.in/shop)
 [![Support](https://img.shields.io/badge/Support-razorpay.me/@aroice-1E88E5?style=flat-square&logo=razorpay)](https://razorpay.me/@aroice)
 
 ## more about my work
